@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>App del Clima</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌦️ App del Clima</h1>
+
+    <!-- Input -->
+    <input type="text" id="cityInput" placeholder="Escribe una ciudad">
+
+    <!-- Botón -->
+    <button id="searchBtn">Buscar</button>
+
+    <!-- Resultado -->
+    <div id="result"></div>
+  </div>
+
+  <!-- ⚙️ Cargar configuración PRIMERO -->
+  <script src="config.js"></script>
+
+  <!-- 📱 Luego cargar la app principal -->
+  <script src="main.js"></script>
+  
+  <!-- 🧪 Tests - runTests() en la consola -->
+  <script src="test.js"></script>
+</body>
+</html>
